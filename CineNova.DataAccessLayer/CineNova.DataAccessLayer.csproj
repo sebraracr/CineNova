@@ -11,9 +11,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Concreate\" />
-    <Folder Include="EntityFramework\" />
-    <Folder Include="Repositories\" />
+    <Folder Include="Concrete\" />
   </ItemGroup>
 
 </Project>
